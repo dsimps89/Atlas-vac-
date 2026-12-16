@@ -13,3 +13,6 @@ Adds two-finger pinch/pan, pause/reset controls, purchased-report keyword freque
 - Public archive refreshes every minute; report snapshots display generation time and story count.
 - Added baseline Content Security Policy (inline scripts/styles still allowed).
 - No schema migration. Stripe live testing, photos, account recovery, full import and server PDF remain outstanding.
+
+## V1.4 historical catalogue
+All 523 source record headings imported from the supplied wall chart, using operation name and start year only. Search by name or year. This is a historical index, not a verified current-status database; detailed mission descriptions, current status and precise locations are not imported. The existing map remains a seven-example schematic. Existing purchases remain keyed by operation name; legacy aliases are not migrated. Stripe and browser PDF limitations remain unchanged.
